@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Vowel Counter</title>
+</head>
+
+<body>
+    <h1>Calculate Number of Vowels</h1>
+    <form method="POST">
+        <input type="text" name="text" value="{{ text }}" placeholder="Enter a string" required>
+        <button type="submit">Count Vowels</button>
+    </form>
+
+    {% if vowel_count is not none %}
+    <p>Vowel count: <strong>{{ vowel_count }}</strong></p>
+    {% endif %}
+</body>
+
+</html>
